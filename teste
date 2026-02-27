@@ -1,0 +1,21 @@
+<!DOCTYPE html> <!--mostra a versão do html usada-->
+
+<html lang="pt-br"> <!--tag raiz-->
+    <head> <!--metadados = funcionam como etiquetas-->
+        <title>Quiz para programadores</title>
+        <meta name="descriotion" content="Quiz interativo para testar conhecimento de programadores"> <!--marcadores de HTML que descrevem o conteúdo de uma página Web-->
+    </head> 
+    <body> <!--parte visual-->
+        <header>
+            <h1>Quiz interativo para programadores</h1>
+            <p>Teste seus conhecimentos em programação e veja a sua pontuação</p> <!--paragrafo-->
+        </header> <!--cabeçalho |tag semantica-->
+        <main>
+            <section> <!--divide os códigos em seções-->
+                <h2>Sobre esse quiz</h2>
+                <p>descrição do quiz</p>
+            </section> 
+        </main> <!--corpo |tag semantica-->
+        <footer></footer> <!--rodapé |tag semantica-->
+    </body>
+</html>
